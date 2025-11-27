@@ -113,12 +113,6 @@ Abhinav Prasad,102,21:36:10
 ### Contributors
 - **Omkar Kadam** – Full Stack Developer & AI Enthusiast
 
----
-
-### License
-MIT License – Feel free to use in college projects, startups, or classrooms!
-
----
 
 **Star this repo if you liked it!**  
 Made with ❤️ using Python & OpenCV
